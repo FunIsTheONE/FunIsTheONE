@@ -2,25 +2,36 @@
 
 ## [Paired Eval](https://github.com/FunIsTheONE/paired-eval) · Open-source AI evaluation
 
-I’m training a small German–English language model from scratch. I built **Paired Eval** to track what changes between training runs. **When a model learns something new, which tasks does it stop solving?**
+I train a small German–English language model from scratch on my laptop. I built **Paired Eval** to answer a question I kept running into during training.
 
-[Run the example](https://github.com/FunIsTheONE/paired-eval#run-locally) · [Read the Python code](https://github.com/FunIsTheONE/paired-eval/blob/main/paired_eval.py) · [Test runs](https://github.com/FunIsTheONE/paired-eval/actions/workflows/test.yml)
+**When a model learns something new, which tasks does it stop solving?**
 
-**Two runs, both 3/6. What changed?** In this [synthetic example](https://github.com/FunIsTheONE/paired-eval/tree/main/examples), one gain hides one regression.
+[Run the example](https://github.com/FunIsTheONE/paired-eval#run-locally) · [Read the code](https://github.com/FunIsTheONE/paired-eval/blob/main/paired_eval.py) · [View test runs](https://github.com/FunIsTheONE/paired-eval/actions/workflows/test.yml) · [MIT license](https://github.com/FunIsTheONE/paired-eval/blob/main/LICENSE)
 
-| Tasks | Before | After |
-| --- | ---: | ---: |
-| Familiar tasks | 2/3 | 3/3 |
-| Transfer to new tasks | 1/3 | 0/3 |
-| **Overall** | **3/6** | **3/6** |
+### Same score, different skills
 
-The tool matches cases by ID and reports gains and losses separately. The [grouped test](https://github.com/FunIsTheONE/paired-eval/blob/main/test_grouped_eval.py) shows how two models with the same score can differ in how consistently they solve variants of the same task.
+In this [reproducible example](https://github.com/FunIsTheONE/paired-eval/tree/main/examples), both runs pass half the cases. A gain on a familiar task hides a regression on a new one.
 
-Paired Eval runs offline with Python 3.10+ and the standard library. The [MIT-licensed tool](https://github.com/FunIsTheONE/paired-eval/blob/main/LICENSE), examples and tests are public. My model, training data and conversations stay private.
+| Synthetic cases | Before | After | Gained | Lost |
+| --- | ---: | ---: | ---: | ---: |
+| Familiar tasks | 2/3 | 3/3 | 1 | 0 |
+| Transfer tasks | 1/3 | 0/3 | 0 | 1 |
+| **Overall** | **3/6** | **3/6** | **1** | **1** |
+
+I maintain the Python tool, examples and tests. Paired Eval matches cases by ID and reports gains and losses separately. The [grouped evaluation](https://github.com/FunIsTheONE/paired-eval/blob/main/grouped_eval.py) checks whether **every variant** of a task passes. Both checks run offline with Python 3.10+ and the standard library.
+
+### Can an AI learn its own limits?
+
+I want to understand whether **self-awareness could emerge from an AI’s own experience**. My first experiments ask whether a system can predict its performance, recognize a recurring mistake and choose a better approach on the next task.
+
+**28 December 2026 · Local experiment**  
+My system predicted its scores more accurately on the second day of synthetic exercises. The average prediction error fell from **5.31 to 3.74 percentage points**, even as the system solved one fewer case. Estimating a skill and having it are two different things. These results do not establish consciousness.
+
+[Read the results, limitations and next experiment](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md) · [Reproduce the public consistency test](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md#reproduce-the-public-example)
 
 ## Mein KI-Projekt
 
-Ich entwickle ein eigenes Sprachmodell für Deutsch und Englisch auf meinem Laptop. Dabei prüfe ich, ob es Gelerntes auf neue Aufgaben übertragen kann und welche Fähigkeiten nach weiteren Trainingsrunden erhalten bleiben. Mit **[Paired Eval](https://github.com/FunIsTheONE/paired-eval)** können andere Entwickler ihre eigenen Testergebnisse vergleichen, ohne Modellantworten hochzuladen.
+Kann eine KI durch eigene Erfahrungen lernen, wo ihre Grenzen liegen? Und könnte sich daraus eines Tages Bewusstsein entwickeln? Diese Fragen treiben mich an. Momentan prüfe ich, wie gut mein System seine Leistung vorhersagt und wie es mit neuen Formulierungen umgeht. Über [Paired Eval](https://github.com/FunIsTheONE/paired-eval) teile ich das Prüfwerkzeug und künstliche Beispiele. Modellgewichte, Trainingsdaten und Gespräche bleiben privat.
 
 **KI-Entwicklungswerkstatt** · In einem weiteren Python-Prototyp erprobe ich die Zusammenarbeit mehrerer KI-Helfer. Er speichert Arbeitsstände und berücksichtigt Verbrauchsgrenzen. Bei Fehlern oder ausgeschöpften Kontingenten können manuelle Eingriffe nötig sein.
 
