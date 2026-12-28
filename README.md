@@ -1,5 +1,8 @@
 # Marvin Banse
 
+> **Open to paid roles and project work · Remote from Germany**  
+> I’d love to work at **OpenAI** on AI evaluation and developer tools. I’d use Paired Eval to test whether Codex can fix the same bug when different developers describe it in their own words. [Get in touch](mailto:marvinbanse0@gmail.com?subject=AI%20evaluation%20collaboration)
+
 ## [Paired Eval](https://github.com/FunIsTheONE/paired-eval) · Open-source AI evaluation
 
 I train a small German–English language model from scratch on my laptop. I built **Paired Eval** to answer a question I kept running into during training.
@@ -10,13 +13,18 @@ I train a small German–English language model from scratch on my laptop. I bui
 
 ### Eight days of work on my own AI · 20–28 December 2026
 
-I design the experiments and use ChatGPT and Codex to help write and test the code.
+I develop this project independently. I work through ideas in long conversations with ChatGPT, then use Codex to turn them into code and tests. I compare the results case by case to see what improved and what broke.
+
+**My local setup** · ASUS TUF Gaming A18 (FA808UH) with an AMD Ryzen 7 260, 16 GB RAM and an NVIDIA GeForce RTX 5050 Laptop GPU (8 GB VRAM). I already have the hardware I need for these experiments.
 
 | Date | Milestone |
 | --- | --- |
 | 20 Dec | I saved the first checkpoint of my own language model and tested the first two versions locally. |
 | 23 Dec | I published [Paired Eval](https://github.com/FunIsTheONE/paired-eval/tree/79d3b9a4a350f256555054163a4f89e33d201cef) and added a check for consistency across different versions of the same task. |
 | 28 Dec | I [published a two-day comparison](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md) of the system’s predictions and its actual scores. Its forecasts improved even though it solved one fewer case. |
+
+[Research notes](https://github.com/FunIsTheONE/FunIsTheONE/tree/main/research) · [Paired Eval development history](https://github.com/FunIsTheONE/paired-eval/commits/main/)  
+I share selected results, limitations and reproducible examples. Private conversations, training data and model weights stay off GitHub.
 
 ### Same score, different skills
 
@@ -60,6 +68,8 @@ Kann eine KI durch eigene Erfahrungen lernen, wo ihre Grenzen liegen? Und könnt
 Als weiteres Projekt plane ich ein **Minecraft-Bedrock-Fantasy-RPG** mit Fähigkeiten, Quests und Dungeons. Der automatische Bauablauf ist noch offen.
 
 ## Zusammenarbeit · Work with me
+
+Ich möchte **bei OpenAI arbeiten** oder in einem bezahlten Projekt an der Auswertung von KI-Systemen mitwirken. Für meine bisherigen Versuche reicht mein eigener Laptop aus. [Veröffentlichte Forschungsnotizen](https://github.com/FunIsTheONE/FunIsTheONE/tree/main/research)
 
 Ich arbeite mit Python, FastAPI, React, TypeScript, JavaScript, HTML5/CSS, Linux, Nginx, Google Cloud und KI-Schnittstellen. Ich nutze KI bei der Entwicklung und prüfe die Ergebnisse selbst.
 
