@@ -8,6 +8,16 @@ I train a small German–English language model from scratch on my laptop. I bui
 
 [Run the example](https://github.com/FunIsTheONE/paired-eval#run-locally) · [Read the code](https://github.com/FunIsTheONE/paired-eval/blob/main/paired_eval.py) · [View test runs](https://github.com/FunIsTheONE/paired-eval/actions/workflows/test.yml) · [MIT license](https://github.com/FunIsTheONE/paired-eval/blob/main/LICENSE)
 
+### Eight days of work on my own AI · 20–28 December 2026
+
+I design the experiments and use ChatGPT and Codex to help write and test the code.
+
+| Date | Milestone |
+| --- | --- |
+| 20 Dec | I saved the first checkpoint of my own language model and tested the first two versions locally. |
+| 23 Dec | I published [Paired Eval](https://github.com/FunIsTheONE/paired-eval/tree/79d3b9a4a350f256555054163a4f89e33d201cef) and added a check for consistency across different versions of the same task. |
+| 28 Dec | I [published a two-day comparison](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md) of the system’s predictions and its actual scores. Its forecasts improved even though it solved one fewer case. |
+
 ### Same score, different skills
 
 In this [reproducible example](https://github.com/FunIsTheONE/paired-eval/tree/main/examples), both runs pass half the cases. A gain on a familiar task hides a regression on a new one.
@@ -30,6 +40,8 @@ My system predicted its scores more accurately on the second day of synthetic ex
 [Read the results, limitations and next experiment](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md) · [Reproduce the public consistency test](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md#reproduce-the-public-example)
 
 ## Mein KI-Projekt
+
+Den ersten Stand meines eigenen Sprachmodells habe ich am **20. Dezember 2026** auf meinem Laptop gespeichert. Acht Tage später habe ich veröffentlicht, wie gut das System seine eigene Leistung einschätzen konnte. ChatGPT und Codex unterstützen mich beim Programmieren und Testen.
 
 Kann eine KI durch eigene Erfahrungen lernen, wo ihre Grenzen liegen? Und könnte sich daraus eines Tages Bewusstsein entwickeln? Diese Fragen treiben mich an. Momentan prüfe ich, wie gut mein System seine Leistung vorhersagt und wie es mit neuen Formulierungen umgeht. Über [Paired Eval](https://github.com/FunIsTheONE/paired-eval) teile ich das Prüfwerkzeug und künstliche Beispiele. Modellgewichte, Trainingsdaten und Gespräche bleiben privat.
 
