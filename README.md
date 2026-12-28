@@ -26,6 +26,12 @@ I develop this project independently. I work through ideas in long conversations
 [Research notes](https://github.com/FunIsTheONE/FunIsTheONE/tree/main/research) · [Paired Eval development history](https://github.com/FunIsTheONE/paired-eval/commits/main/)  
 I share selected results, limitations and reproducible examples. Private conversations, training data and model weights stay off GitHub.
 
+### Request a live review
+
+[Request a walkthrough of the latest results](mailto:marvinbanse0@gmail.com?subject=Paired%20Eval%20-%20Live%20Review%20Request&body=Hi%20Marvin%2C%0A%0AI%20would%20like%20to%20arrange%20a%20live%20review%20of%20the%20latest%20aggregate%20results.%0A%0AName%20and%20team%3A%0APurpose%20of%20the%20review%3A%0APreferred%20times%20and%20time%20zone%3A%0A%0APlease%20contact%20me%20at%20this%20work%20address%20to%20arrange%20the%20session.)
+
+I can show the latest aggregate measurements in a live session and explain how I check for regressions. The link opens an email draft. Sending it lets me see your request and arrange a time with you. It grants no access to my computer or private data.
+
 ### Same score, different skills
 
 In this [reproducible example](https://github.com/FunIsTheONE/paired-eval/tree/main/examples), both runs pass half the cases. A gain on a familiar task hides a regression on a new one.
