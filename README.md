@@ -1,63 +1,48 @@
-# Marvin Banse
+# Marvin Banse · Local AI and evaluation
 
-> **Open to paid roles and project work · Remote from Germany**  
-> I’d love to work at **OpenAI** on AI evaluation and developer tools. I’d use Paired Eval to test whether Codex can fix the same bug when different developers describe it in their own words. [Get in touch](mailto:marvinbanse0@gmail.com?subject=AI%20evaluation%20collaboration)
+I train a small German–English language model on my laptop and maintain **[Paired Eval](https://github.com/FunIsTheONE/paired-eval)**, an open-source Python tool for finding regressions hidden by an unchanged score.
 
-## [Paired Eval](https://github.com/FunIsTheONE/paired-eval) · Open-source AI evaluation
+[Run the example](https://github.com/FunIsTheONE/paired-eval#run-locally) · [Read the latest results](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/local-ai-2027-01-02.md) · [Inspect the tests](https://github.com/FunIsTheONE/paired-eval/actions/workflows/test.yml) · [Get in touch](mailto:marvinbanse0@gmail.com?subject=AI%20evaluation%20collaboration)
 
-I train a small German–English language model from scratch on my laptop. I built **Paired Eval** to answer a question I kept running into during training.
+## What changed in my AI? · 2 January 2027
 
-**When a model learns something new, which tasks does it stop solving?**
+“Does the greenhouse need electricity?” and “Is electricity necessary for the greenhouse?” ask the same question. My system could answer one phrasing and miss the other. To find out why, I tested the language model and the rule-based interpreter separately.
 
-[Run the example](https://github.com/FunIsTheONE/paired-eval#run-locally) · [Read the code](https://github.com/FunIsTheONE/paired-eval/blob/main/paired_eval.py) · [View test runs](https://github.com/FunIsTheONE/paired-eval/actions/workflows/test.yml) · [MIT license](https://github.com/FunIsTheONE/paired-eval/blob/main/LICENSE)
+| What I tested | What I observed |
+| --- | --- |
+| German question wording | Across 121 rounds, selecting a rule recovered **952** previously missed cases and preserved all **484** direct controls. The examples repeat a small set of sentence patterns. |
+| Language model alone | After 450 more training steps, the two fixed test scores went from 2/20 and 0/20 to **2/20 and 1/20**. One additional answer is weak evidence of progress. |
+| Continuity in a simulated world | A local agent can receive a message during a break, return to it later and refer to an earlier workshop event. Its model selects among prepared phrases. **31 local software tests** passed across five suites. |
 
-### Eight days of work on my own AI · 20–28 December 2026
+[Check the counts and limitations](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/local-ai-2027-01-02.md) · [Earlier experiment on predicting mistakes](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md)
 
-I develop this project independently. I work through ideas in long conversations with ChatGPT, then use Codex to turn them into code and tests. I compare the results case by case to see what improved and what broke.
+I started saving model checkpoints on **20 December 2026** and published Paired Eval on **23 December**. I build this project independently, using ChatGPT to challenge ideas and Codex to help implement and test them. My current model has **3.11 million parameters**. The simulation gives me a way to test memory, timing and decisions across days.
 
 **My local setup** · ASUS TUF Gaming A18 (FA808UH) with an AMD Ryzen 7 260, 16 GB RAM and an NVIDIA GeForce RTX 5050 Laptop GPU (8 GB VRAM). I already have the hardware I need for these experiments.
 
-| Date | Milestone |
-| --- | --- |
-| 20 Dec | I saved the first checkpoint of my own language model and tested the first two versions locally. |
-| 23 Dec | I published [Paired Eval](https://github.com/FunIsTheONE/paired-eval/tree/79d3b9a4a350f256555054163a4f89e33d201cef) and added a check for consistency across different versions of the same task. |
-| 28 Dec | I [published a two-day comparison](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md) of the system’s predictions and its actual scores. Its forecasts improved even though it solved one fewer case. |
+## Paired Eval · My open-source work
 
-[Research notes](https://github.com/FunIsTheONE/FunIsTheONE/tree/main/research) · [Paired Eval development history](https://github.com/FunIsTheONE/paired-eval/commits/main/)  
-I share selected results, limitations and reproducible examples. Private conversations, training data and model weights stay off GitHub.
+In the [six-case example](https://github.com/FunIsTheONE/paired-eval/tree/main/examples), both runs score **3/6**. One familiar task improves while a transfer case breaks. The tool identifies the swap, and an optional check can stop a release. The [grouped check](https://github.com/FunIsTheONE/paired-eval/blob/main/grouped_eval.py) also asks whether every wording of a task passes.
 
-### Request a live review
+I maintain the [comparison code](https://github.com/FunIsTheONE/paired-eval/blob/main/paired_eval.py), test cases, examples and [CI workflow](https://github.com/FunIsTheONE/paired-eval/actions/workflows/test.yml). The tool runs offline with Python 3.10+ and the standard library. [MIT license](https://github.com/FunIsTheONE/paired-eval/blob/main/LICENSE)
+
+### How I would use six months of ChatGPT Pro and Codex
+
+For [Codex for Open Source](https://openai.com/form/codex-for-oss/), my priority is to make Paired Eval useful to other maintainers. I would use Codex to reproduce reported bugs with synthetic inputs, review fixes against regression tests and prepare release notes.
+
+My first planned example asks whether a coding assistant can fix the same bug when developers describe it differently. I would publish the synthetic reports, scoring rules and results, including any regressions.
+
+**Open to paid AI evaluation and developer tools work, including at OpenAI.** I work remotely from Germany.
 
 [Request a walkthrough of the latest results](mailto:marvinbanse0@gmail.com?subject=Paired%20Eval%20-%20Live%20Review%20Request&body=Hi%20Marvin%2C%0A%0AI%20would%20like%20to%20arrange%20a%20live%20review%20of%20the%20latest%20aggregate%20results.%0A%0AName%20and%20team%3A%0APurpose%20of%20the%20review%3A%0APreferred%20times%20and%20time%20zone%3A%0A%0APlease%20contact%20me%20at%20this%20work%20address%20to%20arrange%20the%20session.)
 
-I can show the latest aggregate measurements in a live session and explain how I check for regressions. The link opens an email draft. Sending it lets me see your request and arrange a time with you. It grants no access to my computer or private data.
-
-### Same score, different skills
-
-In this [reproducible example](https://github.com/FunIsTheONE/paired-eval/tree/main/examples), both runs pass half the cases. A gain on a familiar task hides a regression on a new one.
-
-| Synthetic cases | Before | After | Gained | Lost |
-| --- | ---: | ---: | ---: | ---: |
-| Familiar tasks | 2/3 | 3/3 | 1 | 0 |
-| Transfer tasks | 1/3 | 0/3 | 0 | 1 |
-| **Overall** | **3/6** | **3/6** | **1** | **1** |
-
-I maintain the Python tool, examples and tests. Paired Eval matches cases by ID and reports gains and losses separately. The [grouped evaluation](https://github.com/FunIsTheONE/paired-eval/blob/main/grouped_eval.py) checks whether **every variant** of a task passes. Both checks run offline with Python 3.10+ and the standard library.
-
-### Can an AI learn its own limits?
-
-I want to understand whether **self-awareness could emerge from an AI’s own experience**. My first experiments ask whether a system can predict its performance, recognize a recurring mistake and choose a better approach on the next task.
-
-**28 December 2026 · Local experiment**  
-My system predicted its scores more accurately on the second day of synthetic exercises. The average prediction error fell from **5.31 to 3.74 percentage points**, even as the system solved one fewer case. Estimating a skill and having it are two different things. These results do not establish consciousness.
-
-[Read the results, limitations and next experiment](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md) · [Reproduce the public consistency test](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/self-assessment.md#reproduce-the-public-example)
+I can walk through aggregate results in a scheduled session. The link opens an email draft. Private conversations, training data, model weights and the local environment stay private.
 
 ## Mein KI-Projekt
 
-Den ersten Stand meines eigenen Sprachmodells habe ich am **20. Dezember 2026** auf meinem Laptop gespeichert. Acht Tage später habe ich veröffentlicht, wie gut das System seine eigene Leistung einschätzen konnte. ChatGPT und Codex unterstützen mich beim Programmieren und Testen.
+Seit dem 20. Dezember 2026 trainiere ich auf meinem Laptop ein eigenes Sprachmodell. In einer simulierten Inselwelt mit Haus, Nachbarschaft und Werkstatt prüfe ich, wie ein KI-System frühere Ereignisse später wieder aufgreift. Mich interessiert, ob sich aus Erfahrung einmal Selbstbewusstsein entwickeln könnte. Die bisherigen Versuche messen einzelne Fähigkeiten und belegen kein Bewusstsein.
 
-Kann eine KI durch eigene Erfahrungen lernen, wo ihre Grenzen liegen? Und könnte sich daraus eines Tages Bewusstsein entwickeln? Diese Fragen treiben mich an. Momentan prüfe ich, wie gut mein System seine Leistung vorhersagt und wie es mit neuen Formulierungen umgeht. Über [Paired Eval](https://github.com/FunIsTheONE/paired-eval) teile ich das Prüfwerkzeug und künstliche Beispiele. Modellgewichte, Trainingsdaten und Gespräche bleiben privat.
+[Meine aktuelle Auswertung](https://github.com/FunIsTheONE/FunIsTheONE/blob/main/research/local-ai-2027-01-02.md) trennt die Fortschritte der Sprachregeln von denen des Modells. Als Nächstes will ich ganze Satzmuster zurückhalten und später prüfen, ob eine gelernte Strategie auch bei unbekannten Formulierungen hilft.
 
 **KI-Entwicklungswerkstatt** · In einem weiteren Python-Prototyp erprobe ich die Zusammenarbeit mehrerer KI-Helfer. Er speichert Arbeitsstände und berücksichtigt Verbrauchsgrenzen. Bei Fehlern oder ausgeschöpften Kontingenten können manuelle Eingriffe nötig sein.
 
